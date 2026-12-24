@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="IMG_9561.jpg" alt="Tanushka Kamle" width="100%">
+</div>
 
 # Hi 👋, I'm Tanushka Kamle
 
