@@ -34,6 +34,7 @@ every project is designed to look beautiful *and* work flawlessly.
 
 | Project | What it does | Live |
 |---|---|---|
+| 🛡️ **[ScamShield UPI](https://github.com/kamletanushka-cloud/scamshield-upi)** | Explainable UPI risk checker with unit tests and CI. | [Live demo](https://scamshield-upi-hazel.vercel.app) |
 | 🖼️ **[Museboard](https://github.com/kamletanushka-cloud/museboard)** | A moodboard for your muses — sign up, upload photos and doodles, file them into named collections, and keep public or private archives that persist in hosted Supabase. | [Live demo](https://museboard-ten.vercel.app) |
 | 🎨 **[Agent Atelier](https://github.com/kamletanushka-cloud/agent-atelier)** | One brief, a whole creative crew — a LangGraph planner, four parallel specialists and a judge that scores out of 10 and sends weak work back for revision. | [Live demo](https://agent-atelier-alpha.vercel.app) |
 | 🗂️ **[PaperTrail](https://github.com/kamletanushka-cloud/paper-trail)** | Ask your documents, follow the trail — a private-by-design RAG document brain that answers with citations back to the exact source chunks. | [Live demo](https://paper-trail-three-plum.vercel.app) |
