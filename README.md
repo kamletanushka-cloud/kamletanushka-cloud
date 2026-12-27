@@ -30,10 +30,13 @@ every project is designed to look beautiful *and* work flawlessly.
 
 ---
 
-## 💻 Featured Projects
+## 💻 Featured Projects — 13 live projects
 
 | Project | What it does | Live |
 |---|---|---|
+| ✋ **[PosePlay](https://github.com/kamletanushka-cloud/poseplay)** | TensorFlow.js hand-tracking arcade — catch stars, dodge bombs, mouse/touch fallback · 14 tests + CI | [▶ Live](https://poseplay-three.vercel.app) |
+| 🔎 **[StackSleuth](https://github.com/kamletanushka-cloud/stacksleuth)** | Explainable error explainer — 32 patterns, ranked causes, exact fixes · 32 tests + CI | [▶ Live](https://stacksleuth-five.vercel.app) |
+| 🎬 **[ReelRoom](https://github.com/kamletanushka-cloud/reelroom)** | Socket.IO watch-party — synced YouTube, chat & reactions · 9 tests + CI | [▶ Live](https://reelroom-60fq.onrender.com) |
 | 🛡️ **[ScamShield UPI](https://github.com/kamletanushka-cloud/scamshield-upi)** | Explainable UPI risk checker with unit tests and CI. | [Live demo](https://scamshield-upi-hazel.vercel.app) |
 | 🖼️ **[Museboard](https://github.com/kamletanushka-cloud/museboard)** | A moodboard for your muses — sign up, upload photos and doodles, file them into named collections, and keep public or private archives that persist in hosted Supabase. | [Live demo](https://museboard-ten.vercel.app) |
 | 🎨 **[Agent Atelier](https://github.com/kamletanushka-cloud/agent-atelier)** | One brief, a whole creative crew — a LangGraph planner, four parallel specialists and a judge that scores out of 10 and sends weak work back for revision. | [Live demo](https://agent-atelier-alpha.vercel.app) |
