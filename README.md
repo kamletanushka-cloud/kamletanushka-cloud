@@ -4,6 +4,10 @@
 
 # Hi 👋, I'm Tanushka Kamle
 
+![Commit Critter](https://commit-critter-nu.vercel.app/api/pet?username=kamletanushka-cloud)
+
+
+
 ### Aspiring AI Engineer · Creative Technologist · Video Editor
 
 *I make videos people watch and websites people use.*
@@ -30,10 +34,13 @@ every project is designed to look beautiful *and* work flawlessly.
 
 ---
 
-## 💻 Featured Projects — 13 live projects
+## 💻 Featured Projects — 16 live projects
 
 | Project | What it does | Live |
 |---|---|---|
+| 🐾 **[Commit Critter](https://github.com/kamletanushka-cloud/commit-critter)** | A pixel pet that evolves from your GitHub activity — feed it commits, watch it grow, shareable SVG card · 18 tests + CI | [▶ Live](https://commit-critter-nu.vercel.app) |
+| 💄 **[GlamCam](https://github.com/kamletanushka-cloud/glamcam)** | AR makeup try-on with a MediaPipe face mesh — 24 shades in real time, saved looks · 17 tests + CI | [▶ Live](https://glamcam.vercel.app) |
+| 🔮 **[Price Prophet](https://github.com/kamletanushka-cloud/price-prophet)** | Machine-learning rent prediction built from scratch — R² 0.974, waterfall breakdown · 23 tests + CI | [▶ Live](https://price-prophet-mocha.vercel.app) |
 | ✋ **[PosePlay](https://github.com/kamletanushka-cloud/poseplay)** | TensorFlow.js hand-tracking arcade — catch stars, dodge bombs, mouse/touch fallback · 14 tests + CI | [▶ Live](https://poseplay-three.vercel.app) |
 | 🔎 **[StackSleuth](https://github.com/kamletanushka-cloud/stacksleuth)** | Explainable error explainer — 32 patterns, ranked causes, exact fixes · 32 tests + CI | [▶ Live](https://stacksleuth-five.vercel.app) |
 | 🎬 **[ReelRoom](https://github.com/kamletanushka-cloud/reelroom)** | Socket.IO watch-party — synced YouTube, chat & reactions · 9 tests + CI | [▶ Live](https://reelroom-60fq.onrender.com) |
@@ -62,7 +69,7 @@ every project is designed to look beautiful *and* work flawlessly.
 ![SQLite](https://img.shields.io/badge/SQLite-0b2545?style=for-the-badge&logo=sqlite&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-352319?style=for-the-badge&logo=pandas&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-13315c?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-070b1a?style=for-the-badge&logo=nextdotjs&logoColor=white) ![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-070b1a?style=for-the-badge&logo=nextdotjs&logoColor=white) ![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-1d6fb8?style=for-the-badge&logo=scikitlearn&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1d6fb8?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-213b2a?style=for-the-badge&logo=supabase&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-722f37?style=for-the-badge&logo=langchain&logoColor=white)
