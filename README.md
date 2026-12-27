@@ -62,7 +62,7 @@ every project is designed to look beautiful *and* work flawlessly.
 ![SQLite](https://img.shields.io/badge/SQLite-0b2545?style=for-the-badge&logo=sqlite&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-352319?style=for-the-badge&logo=pandas&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-13315c?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-070b1a?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-070b1a?style=for-the-badge&logo=nextdotjs&logoColor=white) ![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1d6fb8?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-213b2a?style=for-the-badge&logo=supabase&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-722f37?style=for-the-badge&logo=langchain&logoColor=white)
