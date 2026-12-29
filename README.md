@@ -38,7 +38,7 @@ every project is designed to look beautiful *and* work flawlessly.
 
 | Project | What it does | Live |
 |---|---|---|
-| 🦺 **[SafeSight](https://github.com/kamletanushka-cloud/safesight)** | PPE safety object detection — YOLOv8 fine-tuned by me (mAP50 0.767, NO-Hardhat 0.911), per-worker compliance across photo/video/live camera · 16 tests + CI | [GitHub](https://github.com/kamletanushka-cloud/safesight) |
+| 🦺 **[SafeSight](https://github.com/kamletanushka-cloud/safesight)** | PPE safety object detection — YOLOv8 fine-tuned by me (mAP50 0.767, NO-Hardhat 0.911), per-worker compliance across photo/video/live camera · 16 tests + CI | [▶ Live](https://safesight-4g6g.onrender.com) |
 | 🐾 **[Commit Critter](https://github.com/kamletanushka-cloud/commit-critter)** | A pixel pet that evolves from your GitHub activity — feed it commits, watch it grow, shareable SVG card · 18 tests + CI | [▶ Live](https://commit-critter-nu.vercel.app) |
 | 💄 **[GlamCam](https://github.com/kamletanushka-cloud/glamcam)** | AR makeup try-on with a MediaPipe face mesh — 24 shades in real time, saved looks · 17 tests + CI | [▶ Live](https://glamcam.vercel.app) |
 | 🔮 **[Price Prophet](https://github.com/kamletanushka-cloud/price-prophet)** | Machine-learning rent prediction built from scratch — R² 0.974, waterfall breakdown · 23 tests + CI | [▶ Live](https://price-prophet-mocha.vercel.app) |
